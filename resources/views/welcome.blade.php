@@ -35,7 +35,7 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="navbar active mx-1" aria-current="page" href="{{ route('viaggi') }}">Viaggi</a>
+                        <a class="navbar active mx-1" aria-current="page" href="{{ route('trips.index') }}">Viaggi</a>
                     </li>
                 </ul>
             </div>

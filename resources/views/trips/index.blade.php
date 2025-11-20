@@ -35,7 +35,7 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="navbar active mx-1" aria-current="page" href="{{ route('viaggi') }}">Viaggi</a>
+                        <a class="navbar active mx-1" aria-current="page" href="{{ route('trips.index') }}">Viaggi</a>
                     </li>
                 </ul>
             </div>
@@ -66,7 +66,8 @@
                             <div class="card-body text-center">
                                 <h5 class="card-title">{{ $viaggio['titolo'] }}</h5>
                                 <p class="card-text">{{ $viaggio['preview'] }}</p>
-                                <a href="{{ route('travel', ['id' => $viaggio['id']]) }}" class="btn btn-custom">Clicca
+                                <a href="{{ route('trips.detail', ['id' => $viaggio['id']]) }}"
+                                    class="btn btn-custom">Clicca
                                     qui</a>
                             </div>
                         </div>

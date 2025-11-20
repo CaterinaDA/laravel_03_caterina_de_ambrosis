@@ -1,11 +1,11 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\IndiceController;
+use App\Http\Controllers\TripController;
 use App\Http\Controllers\PublicController;
 
 Route::get('/', [PublicController::class, 'homepage'])->name('homepage');
 
-Route::get('/viaggi', [IndiceController::class, 'viaggi'])->name('viaggi');
+Route::get('/trips', [TripController::class, 'index'])->name('trips.index');
 
-Route::get('/viaggi/{id}', [IndiceController::class, 'travel'])->name('travel');
+Route::get('/trips/detail/{id}', [TripController::class, 'detail'])->name('trips.detail');

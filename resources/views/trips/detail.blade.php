@@ -35,7 +35,7 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="navbar active mx-1" aria-current="page" href="{{ route('viaggi') }}">Viaggi</a>
+                        <a class="navbar active mx-1" aria-current="page" href="{{ route('trips.index') }}">Viaggi</a>
                     </li>
                 </ul>
             </div>
@@ -60,7 +60,6 @@
         <section class="container-fluid">
             <div class="row justify-content-evenly align-items-center">
 
-
                 <div class="card mb-3  card-bg" style="max-width: 560px;">
                     <div class="row g-0 justify-content-center align-items-center">
                         <div class="col-12">
@@ -71,7 +70,7 @@
                                 <h5 class="card-title">{{ $viaggio['titolo'] }}</h5>
                                 <p class="card-text">{{ $viaggio['testo'] }}</p>
                                 <div class="d-flex justify-content-center">
-                                    <a href="{{ route('viaggi') }}" class="btn btn-travel mt-3">Torna ai
+                                    <a href="{{ route('trips.index') }}" class="btn btn-travel mt-3">Torna ai
                                         viaggi</a>
                                 </div>
                             </div>
